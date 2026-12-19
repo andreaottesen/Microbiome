@@ -1,0 +1,17 @@
+{
+  "name": "microbiome-convex",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "convex dev",
+    "deploy": "convex deploy"
+  },
+  "dependencies": {
+    "convex": "^1.51.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  }
+}
